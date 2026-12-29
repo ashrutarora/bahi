@@ -1,0 +1,2 @@
+{ "name": "Bahi", "short_name": "Bahi", "description": "Bank statement PDF to Excel, checked to the paisa", "start_url": ".", "display": "standalone", "background_color": "#ffcf3f", "theme_color": "#ffcf3f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }, { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }] }

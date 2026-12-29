@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bahi: bank statement PDF to Excel, checked to the paisa</title>
+<meta name="description" content="Turn Indian bank statement PDFs into Excel, CSV or Tally. Every row is checked against the balance. Free, open source, and the file never leaves your device.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob:; connect-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#ffcf3f">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body data-state="empty">
+<svg hidden>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zM14 3v5h5"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="m4 12.5 5.5 5.5L20 6.5"/></symbol>
+  <symbol id="i-bad" viewBox="0 0 24 24"><path d="M12 5v9M12 18.5v.01"/></symbol>
+</svg>
+
+<header>
+  <h1><span lang="hi">बही</span> Bahi</h1>
+  <button id="again" class="btn"><svg><use href="#i-file"/></svg>Add another PDF</button>
+  <button id="clear" class="plain">Start over</button>
+</header>
+<input id="file" type="file" accept="application/pdf,.pdf" multiple hidden>
+
+<main id="empty">
+  <h2>Bank statement PDF to Excel, checked to the paisa.</h2>
+  <p class="lead">Every row is tested against the running balance, so you can see that the conversion is right.</p>
+  <button id="drop"><svg><use href="#i-file"/></svg><b>Choose your statement PDFs</b><span>or drop them here. Several months at once is fine.</span></button>
+  <p id="problem" role="alert"></p>
+  <p class="under"><button id="demo" class="link">Try it with a made-up statement</button></p>
+  <dl>
+    <div><dt>Stays on your device</dt><dd>The file is read inside this page. There is no upload, account or limit.</dd></div>
+    <div><dt>Any bank with a balance column</dt><dd>It reads the column headings, so it is not tied to a list of banks. Passwords are fine.</dd></div>
+    <div><dt>Not for scans</dt><dd>It needs the PDF from net banking or email, not a photo of a printout.</dd></div>
+  </dl>
+</main>
+
+<main id="work">
+  <section id="proof" aria-live="polite"><div class="seal"><svg><use href="#i-ok"/></svg></div><div><h2 id="verdict"></h2><p id="detail"></p></div><button id="show-bad" class="btn" hidden>Show them</button></section>
+  <div id="notes"></div>
+  <dl id="sums">
+    <div><dt>Opening</dt><dd id="s-open"></dd></div><div><dt>Money in</dt><dd id="s-in"></dd></div><div><dt>Money out</dt><dd id="s-out"></dd></div><div><dt>Closing</dt><dd id="s-end"></dd></div>
+  </dl>
+  <div id="tools">
+    <input id="find" type="search" placeholder="Search description, name or amount" aria-label="Search">
+    <select id="mode" aria-label="Type of payment"></select>
+    <span id="count" role="status"></span>
+    <div class="saves"><button id="x-tally" class="btn">Tally</button><button id="x-csv" class="btn">CSV</button><button id="x-xlsx" class="btn main"><svg><use href="#i-save"/></svg>Download Excel</button></div>
+  </div>
+  <div class="sheet"><table>
+    <thead><tr><th>Date</th><th>Description</th><th>Name</th><th>Type</th><th class="n">Debit</th><th class="n">Credit</th><th class="n">Balance</th><th><span class="sr">Adds up</span></th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table><p id="none" hidden>Nothing matches that search.</p><div id="more"></div></div>
+  <p class="foot">Click any cell to correct it. Rows are checked again as you type. Name and Type are guesses from the description.</p>
+</main>
+
+<dialog id="lock"><form method="dialog"><h2>This PDF is locked</h2><p id="lock-name"></p><label for="pass">Password</label><input id="pass" type="password" autocomplete="off"><p class="hint" id="lock-hint">Your bank's email says what it is. It is often made from your name, date of birth or customer ID.</p><div class="ends"><button type="button" class="plain" data-close>Skip this file</button><button value="yes" class="btn main">Open</button></div></form></dialog>
+<dialog id="tally"><form method="dialog"><h2>Save for Tally</h2><p>Makes one Payment or Receipt voucher for each row. Both ledgers must already exist in Tally with exactly these names.</p><label for="t-bank">Bank ledger</label><input id="t-bank" required autocomplete="off"><label for="t-other">Other side of every entry</label><input id="t-other" required value="Suspense" autocomplete="off"><p class="hint">Try it on a copy of your company first. This format follows Tally's documentation but has not been tested in Tally yet.</p><div class="ends"><button type="button" class="plain" data-close>Cancel</button><button value="yes" class="btn main">Save XML</button></div></form></dialog>
+<p id="toast" role="status"></p>
+</body>
+</html>

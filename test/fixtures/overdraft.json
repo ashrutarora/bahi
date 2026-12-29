@@ -1,0 +1,326 @@
+{
+"rows": [
+{
+"date": "2024-04-01",
+"text": "UPI/DR/397240422693/TIFFIN EXPRESS/HDFC/pay39724/Invoice 450.00 May",
+"ref": "",
+"debit": 65106,
+"credit": 0,
+"balance": -1565106
+},
+{
+"date": "2024-04-01",
+"text": "NACH DR MEERA STORES EMI 429001851327 05 07 2024",
+"ref": "",
+"debit": 0,
+"credit": 14522,
+"balance": -1550584
+},
+{
+"date": "2024-04-01",
+"text": "UPI-NOVA ENGINEERING PVT LTD-nova@okaxis-UTIB0000123-481001841862-PAYMENT FROM PHONE",
+"ref": "",
+"debit": 0,
+"credit": 40389,
+"balance": -1510195
+},
+{
+"date": "2024-04-01",
+"text": "POS 416021XXXXXX1234 ANITA DESAI",
+"ref": "",
+"debit": 0,
+"credit": 29810,
+"balance": -1480385
+},
+{
+"date": "2024-04-04",
+"text": "SMS CHARGES 2024 QTR 1",
+"ref": "",
+"debit": 0,
+"credit": 5159400,
+"balance": 3679015
+},
+{
+"date": "2024-04-04",
+"text": "BY CASH",
+"ref": "",
+"debit": 0,
+"credit": 7271473,
+"balance": 10950488
+},
+{
+"date": "2024-04-05",
+"text": "UPI-NOVA ENGINEERING PVT LTD-nova@okaxis-UTIB0000123-836196893135-PAYMENT FROM PHONE",
+"ref": "",
+"debit": 13041200,
+"credit": 0,
+"balance": -2090712
+},
+{
+"date": "2024-04-05",
+"text": "NACH DR RAVI KUMAR EMI 212606501917 05 07 2024",
+"ref": "",
+"debit": 72386,
+"credit": 0,
+"balance": -2163098
+},
+{
+"date": "2024-04-05",
+"text": "BY CASH",
+"ref": "",
+"debit": 0,
+"credit": 19352,
+"balance": -2143746
+},
+{
+"date": "2024-04-08",
+"text": "UPI-NOVA ENGINEERING PVT LTD-nova@okaxis-UTIB0000123-436241862369-PAYMENT FROM PHONE",
+"ref": "",
+"debit": 9397193,
+"credit": 0,
+"balance": -11540939
+},
+{
+"date": "2024-04-11",
+"text": "ATM WDL ATM CASH 9503 MG ROAD BANGALORE",
+"ref": "",
+"debit": 0,
+"credit": 55703,
+"balance": -11485236
+},
+{
+"date": "2024-04-12",
+"text": "NEFT CR-SBIN0001234-QUIKPAY-SALARY-835652156818",
+"ref": "",
+"debit": 5277530,
+"credit": 0,
+"balance": -16762766
+},
+{
+"date": "2024-04-15",
+"text": "BY CASH",
+"ref": "",
+"debit": 85849,
+"credit": 0,
+"balance": -16848615
+},
+{
+"date": "2024-04-15",
+"text": "ATM WDL ATM CASH 2149 MG ROAD BANGALORE",
+"ref": "",
+"debit": 0,
+"credit": 1678970,
+"balance": -15169645
+},
+{
+"date": "2024-04-16",
+"text": "BY CASH",
+"ref": "",
+"debit": 3259700,
+"credit": 0,
+"balance": -18429345
+},
+{
+"date": "2024-04-16",
+"text": "IMPS-157787112166-LAKSHMI TEXTILES-HDFC-XXXXXXXX1234-RENT",
+"ref": "",
+"debit": 0,
+"credit": 74828,
+"balance": -18354517
+},
+{
+"date": "2024-04-16",
+"text": "ATM WDL ATM CASH 9605 MG ROAD BANGALORE",
+"ref": "",
+"debit": 0,
+"credit": 61699,
+"balance": -18292818
+},
+{
+"date": "2024-04-16",
+"text": "UPI-ANITA DESAI-anita@okaxis-UTIB0000123-235677826596-PAYMENT FROM PHONE",
+"ref": "",
+"debit": 1650906,
+"credit": 0,
+"balance": -19943724
+},
+{
+"date": "2024-04-17",
+"text": "INTEREST PAID",
+"ref": "",
+"debit": 0,
+"credit": 2006007,
+"balance": -17937717
+},
+{
+"date": "2024-04-20",
+"text": "CHQ PAID-MICR CTS-NOVA ENGINEERING PVT LTD",
+"ref": "",
+"debit": 0,
+"credit": 7046668,
+"balance": -10891049
+},
+{
+"date": "2024-04-21",
+"text": "POS 416021XXXXXX1234 RAILBOOK",
+"ref": "",
+"debit": 2623600,
+"credit": 0,
+"balance": -13514649
+},
+{
+"date": "2024-04-22",
+"text": "POS 416021XXXXXX1234 NOVA ENGINEERING PVT LTD",
+"ref": "",
+"debit": 6740565,
+"credit": 0,
+"balance": -20255214
+},
+{
+"date": "2024-04-24",
+"text": "INTEREST PAID",
+"ref": "",
+"debit": 97256,
+"credit": 0,
+"balance": -20352470
+},
+{
+"date": "2024-04-26",
+"text": "INTEREST PAID",
+"ref": "",
+"debit": 20867,
+"credit": 0,
+"balance": -20373337
+},
+{
+"date": "2024-04-26",
+"text": "UPI/DR/640412091179/S K TRADERS/HDFC/pay64041/Invoice 450.00 May",
+"ref": "",
+"debit": 31520,
+"credit": 0,
+"balance": -20404857
+},
+{
+"date": "2024-04-27",
+"text": "POS 416021XXXXXX1234 QUIKPAY",
+"ref": "",
+"debit": 0,
+"credit": 9743,
+"balance": -20395114
+},
+{
+"date": "2024-04-28",
+"text": "IMPS-139080882351-ANITA DESAI-HDFC-XXXXXXXX1234-RENT",
+"ref": "",
+"debit": 80578,
+"credit": 0,
+"balance": -20475692
+},
+{
+"date": "2024-04-29",
+"text": "INTEREST PAID",
+"ref": "",
+"debit": 11441100,
+"credit": 0,
+"balance": -31916792
+},
+{
+"date": "2024-04-30",
+"text": "INTEREST PAID",
+"ref": "",
+"debit": 0,
+"credit": 8365800,
+"balance": -23550992
+},
+{
+"date": "2024-04-30",
+"text": "ATM WDL ATM CASH 0505 MG ROAD BANGALORE",
+"ref": "",
+"debit": 86208,
+"credit": 0,
+"balance": -23637200
+},
+{
+"date": "2024-04-30",
+"text": "ATM WDL ATM CASH 6117 MG ROAD BANGALORE",
+"ref": "",
+"debit": 0,
+"credit": 933152,
+"balance": -22704048
+},
+{
+"date": "2024-04-30",
+"text": "BY CASH",
+"ref": "",
+"debit": 0,
+"credit": 10891000,
+"balance": -11813048
+},
+{
+"date": "2024-04-30",
+"text": "ATM WDL ATM CASH 2156 MG ROAD BANGALORE",
+"ref": "",
+"debit": 0,
+"credit": 49108,
+"balance": -11763940
+},
+{
+"date": "2024-04-30",
+"text": "BY CASH",
+"ref": "",
+"debit": 0,
+"credit": 14623,
+"balance": -11749317
+},
+{
+"date": "2024-05-01",
+"text": "UPI/DR/311703037637/S K TRADERS/HDFC/pay31170/Invoice 450.00 May",
+"ref": "",
+"debit": 9263900,
+"credit": 0,
+"balance": -21013217
+},
+{
+"date": "2024-05-02",
+"text": "NEFT CR-SBIN0001234-ANITA DESAI-SALARY-624912711307",
+"ref": "",
+"debit": 0,
+"credit": 8714497,
+"balance": -12298720
+},
+{
+"date": "2024-05-03",
+"text": "CHQ PAID-MICR CTS-ANITA DESAI",
+"ref": "",
+"debit": 0,
+"credit": 7328437,
+"balance": -4970283
+},
+{
+"date": "2024-05-03",
+"text": "NACH DR RAILBOOK EMI 666134732354 05 07 2024",
+"ref": "",
+"debit": 0,
+"credit": 9027688,
+"balance": 4057405
+},
+{
+"date": "2024-05-03",
+"text": "SMS CHARGES 2024 QTR 1",
+"ref": "",
+"debit": 43636,
+"credit": 0,
+"balance": 4013769
+},
+{
+"date": "2024-05-04",
+"text": "CHQ PAID-MICR CTS-ANITA DESAI",
+"ref": "",
+"debit": 465800,
+"credit": 0,
+"balance": 3547969
+}
+],
+"bank": "Canara Bank",
+"account": "1234"
+}
